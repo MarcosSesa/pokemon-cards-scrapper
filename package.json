@@ -1,0 +1,24 @@
+{
+  "name": "cards-script",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "start:errors": "tsx src/errors.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "puppeteer": "^24.29.1",
+    "tsx": "^4.20.6",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/puppeteer": "^5.4.7",
+    "typescript": "^5.9.3"
+  }
+}
